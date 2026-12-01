@@ -1,0 +1,17 @@
+[project]
+name = "shot-analyzer"
+version = "0.1.0"
+description = "Basketball shot detection and analysis from video"
+requires-python = ">=3.10"
+dependencies = [
+    "ultralytics>=8.4",
+    "roboflow",
+    "python-dotenv",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
